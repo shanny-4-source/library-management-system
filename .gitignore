@@ -1,0 +1,19 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependencies
+/node_modules
+/vendor
+
+# Environment files
+.env
+
+# XAMPP / local configs
+db.php
+
+# Uploaded files (optional)
+uploads/
